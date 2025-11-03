@@ -1,0 +1,7 @@
+// AUTO-GENERATED MODULES - Add these to app.module.ts imports array
+import { CustomersModule } from './modules/customers/customers.module';
+import { TasksModule } from './modules/tasks/tasks.module';
+
+// Add to @Module imports array:
+// CustomersModule,
+// TasksModule
